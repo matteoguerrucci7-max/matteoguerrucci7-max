@@ -16,7 +16,7 @@ I love learning new things, and I like taking a piece of mathematics apart, impl
 |---|---|---|
 | [**PCA-Rugby**](https://github.com/matteoguerrucci7-max/PCA-Rugby) | Finds the "playing-style axes" of a rugby squad and builds balanced training groups | PCA, power method + deflation, SVD, Eckart–Young, LU-based inverse iteration |
 | [**Machine-Learning**](https://github.com/matteoguerrucci7-max/Machine-Learning) | The mathematics behind core ML models, theory first, then clean NumPy code | Statistical learning theory, PAC/VC, PCA/PPCA, GMM, regression, SVM & kernels |
-| [**Rugby-Role-Scouting](https://github.com/matteoguerrucci7-max/Rugby-Role-Scouting) |Variational max-margin factor model for rugby position recognition and player scouting from few matches |
+| [**Rugby-Role-Scouting](https://github.com/matteoguerrucci7-max/Rugby-Role-Scouting) |Variational max-margin factor model for rugby position recognition and player scouting from few matches | PPCA, SVM, KKT conditions, Variational inference |
 
 ---
 
